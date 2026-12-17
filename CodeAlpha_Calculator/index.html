@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b12" />
+  <title>CodeAlpha | Scientific Web Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grid-glow"></div>
+  <div class="particles" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <main>
+    <section class="intro-screen" id="introScreen">
+      <div class="intro-card">
+        <div class="eyebrow"><span class="eyebrow-line"></span> CODEALPHA FRONTEND INTERNSHIP <span class="eyebrow-line"></span></div>
+        <div class="symbol-row" aria-hidden="true"><span>＋</span><span>−</span><span>×</span><span>÷</span></div>
+        <div class="brand-mark">
+          <div class="mini-display">0<span class="cursor">▍</span></div>
+          <div class="mini-keys"><i>＋</i><i>−</i><i>×</i><i>÷</i></div>
+        </div>
+        <div class="brand-name">CODEALPHA <span>×</span> EAS</div>
+        <h1><span>SCIENTIFIC</span><br>WEB CALCULATOR</h1>
+        <p class="intro-subtitle">A smarter way to calculate — sleek design, powerful tools.</p>
+        <div class="feature-pills">
+          <span>Scientific Functions</span><span>Expression History</span>
+          <span>Keyboard Support</span><span>Animated Interface</span>
+        </div>
+        <p class="built-line">BUILT WITH HTML5 · CSS3 · VANILLA JAVASCRIPT</p>
+        <button class="enter-button" id="enterButton" type="button">
+          <span>CLICK HERE</span><b aria-hidden="true">↗</b>
+        </button>
+        <div class="creator-card">
+          <small>CREATED &amp; DEVELOPED BY</small>
+          <strong>EHTISHAM AHMED SIDDIQUI</strong>
+          <span>BS IN KARACHI UNIVERSITY</span>
+        </div>
+        <footer>Frontend Development Internship Program</footer>
+      </div>
+    </section>
+
+    <section class="calculator-screen" id="calculatorScreen" aria-label="Scientific calculator">
+      <header class="topbar">
+        <a class="top-brand" href="#" aria-label="CodeAlpha calculator home"><span class="top-logo">∑</span><span>CODEALPHA <small>FRONTEND INTERNSHIP</small></span></a>
+        <div class="top-status"><span class="status-dot"></span> SCIENTIFIC MODE</div>
+        <button class="back-button" id="backButton" type="button">↶ <span>Intro</span></button>
+      </header>
+
+      <div class="workspace">
+        <section class="calculator-panel">
+          <div class="panel-heading">
+            <div><span class="section-kicker">PRECISION TOOL</span><h2>Scientific Calculator</h2></div>
+            <button class="angle-toggle" id="angleToggle" type="button">DEG</button>
+          </div>
+          <div class="display">
+            <div class="expression" id="expression" aria-live="polite">Ready for your calculation</div>
+            <div class="result" id="result">0</div>
+            <div class="display-bottom"><span id="displayMessage">Enter an expression</span><span>⌫ BACKSPACE</span></div>
+          </div>
+
+          <div class="keypad">
+            <button class="key utility" data-action="clear">AC</button>
+            <button class="key utility" data-action="backspace">⌫</button>
+            <button class="key utility" data-value="(">(</button>
+            <button class="key utility" data-value=")">)</button>
+            <button class="key function" data-value="sin(">sin</button>
+            <button class="key function" data-value="cos(">cos</button>
+            <button class="key function" data-value="tan(">tan</button>
+            <button class="key function" data-value="sqrt(">√</button>
+            <button class="key function" data-value="log(">log</button>
+            <button class="key function" data-value="ln(">ln</button>
+            <button class="key function" data-value="^2">x²</button>
+            <button class="key function" data-value="^">xʸ</button>
+
+            <button class="key number" data-value="7">7</button>
+            <button class="key number" data-value="8">8</button>
+            <button class="key number" data-value="9">9</button>
+            <button class="key operator" data-value="÷">÷</button>
+            <button class="key number" data-value="4">4</button>
+            <button class="key number" data-value="5">5</button>
+            <button class="key number" data-value="6">6</button>
+            <button class="key operator" data-value="×">×</button>
+            <button class="key number" data-value="1">1</button>
+            <button class="key number" data-value="2">2</button>
+            <button class="key number" data-value="3">3</button>
+            <button class="key operator" data-value="−">−</button>
+            <button class="key number zero" data-value="0">0</button>
+            <button class="key number" data-value=".">.</button>
+            <button class="key utility" data-value="%">%</button>
+            <button class="key operator" data-value="+">+</button>
+            <button class="key function" data-value="π">π</button>
+            <button class="key function" data-value="e">e</button>
+            <button class="key function" data-value="!">n!</button>
+            <button class="key equals" data-action="equals">=</button>
+          </div>
+          <div class="panel-foot"><span><i></i> LIVE CALCULATION ENGINE</span><span>KEYBOARD ENABLED</span></div>
+        </section>
+
+        <aside class="history-panel">
+          <div class="history-heading"><div><span class="section-kicker">YOUR RECENT WORK</span><h3>Calculation History</h3></div><button id="clearHistory" type="button">Clear all</button></div>
+          <div class="history-list" id="historyList"><div class="empty-history"><span>↗</span><strong>No calculations yet</strong><small>Your completed calculations will appear here.</small></div></div>
+          <div class="history-note"><span class="history-icon">⌁</span><p>Tip: Use your keyboard to enter numbers and operators. Press <b>Enter</b> to calculate.</p></div>
+          <div class="quick-info"><div><span>MODE</span><b id="modeLabel">DEGREES</b></div><div><span>ENGINE</span><b>PRECEDENCE</b></div></div>
+        </aside>
+      </div>
+      <footer class="site-footer"><span>CODEALPHA FRONTEND INTERNSHIP PROGRAM</span><span>DESIGNED &amp; DEVELOPED BY <b>EHTISHAM AHMED SIDDIQUI</b></span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
